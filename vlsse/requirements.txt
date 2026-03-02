@@ -1,0 +1,15 @@
+opencv-python
+ultralytics
+torch
+torchvision
+ftfy
+regex
+tqdm
+git+https://github.com/openai/CLIP.git
+faiss-cpu
+streamlit
+numpy
+pillow
+lapx>=0.5.2
+google-generativeai
+google-genai
