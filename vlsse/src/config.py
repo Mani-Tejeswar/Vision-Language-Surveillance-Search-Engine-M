@@ -22,7 +22,7 @@ CLIP_MODEL_NAME = "openai/clip-vit-base-patch32"
 EMBEDDING_DIM = 512
 
 # VLM Settings
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyCZ29ERHmLAS0AHWKBXXSP3soPTAcr-1Ck") # User provided key
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY") # User provided key
 GEMINI_MODEL_NAME = "gemini-1.5-flash"  # Corrected from 2.5
 
 # Privacy Settings
